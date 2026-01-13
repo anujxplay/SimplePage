@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+#left{
+    position: relative;
+    width: 40%;
+    height: 100%;
+    
+
+}
+
+#lnav{
+    
+    width: 100%;
+    display: flex;
+    padding: 20px 30px;
+    justify-content: space-between;
+}
+#lnavr{
+    
+    display: flex;
+    align-items: center;
+}
+#lnavr a{
+    margin-top: 7px;
+    margin-right: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    opacity: 0.6;
+    padding-bottom: 5px;
+    border-bottom: 2px solid black;
+}
+#lnavr i{
+    color:rgb(0, 183, 255);
+    margin-top: 7px;
+}
+
+#left #textcenter{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#textcenter h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 70px;
+    font-weight: 700;
+}
+#textcenter p{
+    opacity: 0.6;
+    font-size: 14px;
+    line-height: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+#textcenter a{
+    text-decoration: none;
+    color: black;
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.6;
+}
+#right{
+    width: 60%;
+    height: 100%;
+    background-color: rgb(255, 0, 0);
+
+}
+#rtop{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    background-color: aquamarine;
+}
+#rtopleft {
+    background: url(../img/bottom1.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 55%;
+    height: 100%;
+}
+
+#rtopleft p {
+    font-family: 'Sofia', sans-serif;
+    opacity: 0.8;
+    
+    font-size: 5vw;
+    /* Responsive font size based on viewport width */
+    margin-left: 10vw;
+    /* Adjust margin using viewport width */
+    margin-top: 20vh;
+    /* Adjust margin using viewport height */
+    color:rgb(255, 255, 255);
+}
+
+ /* Add media queries to make the text more responsive on different devices */
+/* @media (max-width: 768px) { */
+    /* #rtopleft p { */
+        /* font-size: 7vw; */
+        /* Smaller screens will have a larger relative font size */
+        /* margin-left: 5vw; */
+                                       /* Adjust margins for smaller screens */
+        /* margin-top: 15vh; */
+    /* } */
+/* } */ 
+
+@media (max-width: 500px) {
+    #rtopleft p {
+        font-size: 8vw;
+        /* Even larger font size for very small screens */
+        margin-left: 5vw;
+        margin-top: 10vh;
+    }
+}
+#rtopright {
+    background:url(../img/row1r.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 45%;
+    height: 100%;
+}
+#rbottom {
+    width: 100%;
+    height: 50%;
+    background: url(../img/bottom2.jpg);
+    background-size:cover;
+    background-position: center;
+}
+
+@media(max-width:500px){
+    #main{
+        flex-direction: column;
+
+    }
+    #main #left{
+        width: 100%;
+    }
+    #main #right{
+        width: 100%;
+    }
+}
